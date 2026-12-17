@@ -120,7 +120,7 @@
     },
     {
       "parameters": {
-        "content": "## POST messages/:session/bulk\nCopy the Production URL from the **POST :session/bulk** Webhook node. Replace `:session` with your running WAHA session name and set `BULK_URL` to that URL.\n\n### Curl Example\ncurl -X POST -H \"Content-Type: application/json\" -d '[\n    {\n        \"text\": \"Hi there!\",\n        \"phone\": \"123123\"\n    },\n    {\n        \"text\": \"Hi there!\",\n        \"phone\": \"123123\"\n    }\n]' \"$BULK_URL\"",
+        "content": "## POST messages/:session/bulk\nCopy the Production URL from the **POST :session/bulk** Webhook node. Replace `:session` with your running WAHA session name and set `BULK_URL` to that URL.\n\n### Curl Example\nBULK_URL='paste your production URL with the session name here'\ncurl -X POST -H \"Content-Type: application/json\" -d '[\n    {\n        \"text\": \"Hi there!\",\n        \"phone\": \"123123\"\n    },\n    {\n        \"text\": \"Hi there!\",\n        \"phone\": \"123123\"\n    }\n]' \"$BULK_URL\"",
         "height": 753.6743758037387,
         "width": 1091.3418023303166,
         "color": 4
